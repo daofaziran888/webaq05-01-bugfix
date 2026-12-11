@@ -21,6 +21,8 @@ pip-wheel-metadata/
 dist/
 build/
 out/
+# 私有排障产物：内部调试映射只留在本机，不进版本库、不随发布物公开
+debug-maps/
 target/
 **/target/
 .gradle/
